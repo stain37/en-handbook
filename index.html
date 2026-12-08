@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>考研英语大作文 · 方法手册</title>
+<title>考研英语一 · 方法手册</title>
 <style>
 
 :root{
@@ -756,6 +756,120 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 #sec-culture .bar{grid-template-columns:86px 1fr 40px}}
 
 
+/* ===== predict ===== */
+#sec-predict *{box-sizing:border-box}
+#sec-predict .wrap{max-width:900px;margin:0 auto;padding:36px 20px 80px}
+#sec-predict h1{font-size:28px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em}
+#sec-predict .sub{color:var(--sub);font-size:14.5px;margin-bottom:8px}
+#sec-predict .rule{height:2px;background:var(--ink);margin:18px 0 26px}
+#sec-predict nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+#sec-predict nav a{font-size:13px;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;text-decoration:none}
+#sec-predict nav a:hover{border-color:var(--g);color:var(--g)}
+#sec-predict .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:0 0 18px}
+#sec-predict .card h2{font-size:19px;margin:0 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+#sec-predict .card h2 .num{background:var(--ink);color:#fff;font-size:13px;border-radius:6px;padding:2px 7px;font-weight:600;letter-spacing:.02em}
+#sec-predict .card .tag{font-size:12.5px;color:var(--sub);font-weight:400;border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+#sec-predict .card p.lead{margin:6px 0 14px;color:var(--sub);font-size:14.5px}
+#sec-predict .card p{margin:10px 0}
+#sec-predict b{font-weight:650}
+#sec-predict code{font:13px/1.5 ui-monospace,Consolas,monospace;background:#f1f3f5;border-radius:4px;padding:1px 5px;color:#334}
+#sec-predict .lead2{border-left:3px solid var(--g);background:#eef5f0;padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0 16px;font-size:15px}
+#sec-predict .lead2.o{border-left-color:var(--amber);background:#fdf6e6}
+#sec-predict .lead2.r{border-left-color:var(--red);background:#fdf0ee}
+#sec-predict table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+#sec-predict th,#sec-predict td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+#sec-predict th{background:#f7f8f9;font-weight:650;font-size:13.5px;color:#374151}
+#sec-predict td.c{text-align:center}
+#sec-predict .g{color:var(--g);font-weight:650}
+#sec-predict .r{color:var(--red)}
+#sec-predict .m{color:var(--amber)}
+#sec-predict .sk{border-left:3px solid var(--g);background:#f7fbf8;padding:13px 15px;border-radius:0 8px 8px 0;margin:10px 0;font-size:15px;line-height:1.9}
+#sec-predict .sk em{font-style:normal;background:#e6f0ea;color:var(--g);border-radius:4px;padding:1px 5px;font-weight:600}
+#sec-predict .sk em.o{background:#fdf2d6;color:var(--amber)}
+#sec-predict .tpl{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0;font-size:14.5px;line-height:1.85;background:#fcfcfd;font-family:ui-monospace,Consolas,"SF Mono",monospace}
+#sec-predict .tpl b{font-weight:650;color:var(--g)}
+#sec-predict .pit{border:1px solid #f2d5cf;background:#fdf0ee;border-radius:8px;padding:11px 14px;margin:12px 0;font-size:14.5px}
+#sec-predict .pit b{color:var(--red)}
+#sec-predict .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#sec-predict .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#sec-predict .box{border:1px solid var(--line);border-radius:10px;padding:13px 15px;background:#fcfcfd}
+#sec-predict .box h4{margin:0 0 6px;font-size:14.5px}
+#sec-predict .box p{margin:4px 0;font-size:14px;color:#374151}
+#sec-predict .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#sec-predict .chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#fff;color:#374151}
+#sec-predict .chip.v{border-color:#cfe3d8;background:#f2f8f5;color:#2f6f4f}
+#sec-predict .essay{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:10px 0;font-size:15px;line-height:1.95}
+#sec-predict .essay .pno{display:inline-block;font-size:12px;background:#eef5f0;color:var(--g);border-radius:5px;padding:1px 7px;margin-right:8px;font-weight:650}
+#sec-predict .essay u{text-decoration-color:#9ec7b0;text-underline-offset:3px}
+#sec-predict .hint{font-size:13px;color:var(--sub);margin:6px 0}
+#sec-predict .foot{color:var(--sub);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:760px){#sec-predict .two,#sec-predict .grid3{grid-template-columns:1fr}}
+
+
+/* ===== sort ===== */
+#sec-sort *{box-sizing:border-box}
+#sec-sort .wrap{max-width:880px; margin:0 auto; padding:34px 20px 70px}
+#sec-sort header.page{margin-bottom:16px; padding-bottom:16px; border-bottom:2px solid var(--ink)}
+#sec-sort h1{font-size:25px; margin:0 0 8px; letter-spacing:.2px}
+#sec-sort .sub{color:var(--muted); font-size:13.5px}
+#sec-sort .sub b{color:var(--ink)}
+#sec-sort nav{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px}
+#sec-sort nav a{font-size:13px; text-decoration:none; color:#374151; background:#fff;
+    border:1px solid var(--line); border-radius:999px; padding:4px 11px}
+#sec-sort nav a:hover{border-color:var(--g); color:var(--g)}
+#sec-sort .card{background:var(--paper); border:1px solid var(--line); border-radius:12px;
+    padding:20px 22px; margin:16px 0; box-shadow:0 1px 2px rgba(16,24,40,.04)}
+#sec-sort .head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+#sec-sort .no{font:700 12.5px/1 -apple-system,sans-serif; color:#fff; background:var(--ink);
+    padding:5px 8px; border-radius:6px; letter-spacing:.5px}
+#sec-sort .topic{font-size:18px; font-weight:700}
+#sec-sort h3{font-size:13.5px; margin:16px 0 6px; color:#6b7280; font-weight:600; letter-spacing:.4px}
+#sec-sort p{margin:0 0 10px}
+#sec-sort .lead{font-size:15px; background:#f7f9f8; border-left:3px solid var(--g);
+    border-radius:0 8px 8px 0; padding:10px 13px; margin:0 0 12px}
+#sec-sort .lead b{color:var(--g)}
+#sec-sort ul.tight{margin:0 0 10px; padding-left:20px}
+#sec-sort ul.tight li{margin:0 0 5px; font-size:14.5px}
+#sec-sort ul.tight b{color:var(--g)}
+#sec-sort table.data{border-collapse:collapse; width:100%; font-size:13.5px; margin:6px 0 10px}
+#sec-sort table.data th,#sec-sort table.data td{border:1px solid var(--line); padding:7px 9px; text-align:left; vertical-align:top}
+#sec-sort table.data th{background:#fafafa; font-weight:600; color:#374151}
+#sec-sort table.data td.c{text-align:center; white-space:nowrap}
+#sec-sort .q{font-family:Georgia,"Times New Roman",serif}
+#sec-sort .bad{color:#b23a2e}
+#sec-sort .ok{color:#2f6f4f}
+#sec-sort b.hit{color:var(--g); background:#eaf2ec; border-radius:3px; padding:0 2px}
+#sec-sort .flow{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:0 0 10px}
+#sec-sort .flow div{background:#f7f9f8; border:1px solid #dfe7e2; border-radius:8px; padding:9px 10px; font-size:12.5px; line-height:1.55}
+#sec-sort .flow b{display:block; color:var(--g); font-size:12px; margin-bottom:3px}
+@media(max-width:680px){#sec-sort .flow{grid-template-columns:1fr}}
+#sec-sort .pit{font-size:13.5px; background:#fdf7f6; border:1px solid #f0dcda; border-radius:8px;
+    padding:9px 12px; margin:0 0 8px}
+#sec-sort .pit b{color:var(--red)}
+#sec-sort .hint{color:var(--muted); font-size:12.5px; margin:0 0 10px}
+#sec-sort code{background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:13px}
+#sec-sort /* 答案链 */
+  .chain{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:10px 0 4px}
+#sec-sort .chain span{display:inline-flex; align-items:center; justify-content:center;
+    min-width:40px; height:34px; border-radius:7px; font:700 14px/1 -apple-system,sans-serif}
+#sec-sort .chain .slot{border:1.5px dashed #c9a227; color:var(--amber); background:#fdf9ee}
+#sec-sort .chain .given{border:1px solid #cfe2d6; color:var(--g); background:#e8f1eb}
+#sec-sort .chain .ans{border:1px solid #f0dcb4; color:#8a6410; background:#fdf3da}
+#sec-sort .legend{font-size:12.5px; color:var(--muted); margin:0 0 10px}
+#sec-sort /* 接缝 */
+  .seam{border:1px solid var(--line); border-radius:10px; margin:0 0 10px; overflow:hidden}
+#sec-sort .seam .bar{background:#fafafa; border-bottom:1px solid var(--line); padding:6px 12px;
+    font-size:12.5px; color:#374151; display:flex; gap:10px; flex-wrap:wrap; align-items:baseline}
+#sec-sort .seam .bar b{font-size:13px}
+#sec-sort .seam .body{padding:10px 12px}
+#sec-sort .seam .side{font-family:Georgia,"Times New Roman",serif; font-size:14px; line-height:1.7; margin:0 0 6px}
+#sec-sort .seam .side .tag{font:700 11px/1 -apple-system,sans-serif; color:#fff; background:#9aa9b6;
+    border-radius:4px; padding:3px 5px; margin-right:6px; vertical-align:2px}
+#sec-sort .seam .why{font-size:13px; color:#374151; background:#f7f9f8; border-radius:7px; padding:7px 10px; margin:8px 0 0}
+#sec-sort .seam .why b{color:var(--g)}
+@media print{#sec-sort .card{box-shadow:none; break-inside:avoid}}
+
+
 /* ===== drill ===== */
 #sec-drill *{box-sizing:border-box}
 #sec-drill .wrap{max-width:820px; margin:0 auto; padding:34px 20px 70px}
@@ -858,7 +972,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 <div id="progress"></div>
 
 <div class="topbar">
-  <div class="brand">考研英语大作文 · <span>方法手册</span></div>
+  <div class="brand">考研英语一 · <span>方法手册</span></div>
   <div class="search"><span>⌕</span><input id="q" placeholder="搜：折点 / 分组 / 连接句 / majority …（回车跳转）" autocomplete="off"></div>
   <div class="tools">
     <button class="btn ghost" id="menu">目录</button>
@@ -4091,6 +4205,546 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 </div>
 
 </section>
+<section class="book-sec" id="sec-predict" data-num="4.7" data-title="押题 · 反押题三篇" data-sub="三轮换 × 三板斧 × 三个话题的可抄成品" data-group="话题专项">
+  <div class="sec-head"><div class="kicker">话题专项</div><h2><span class="num">4.7</span>押题 · 反押题三篇</h2><p>三轮换 × 三板斧 × 三个话题的可抄成品</p></div>
+
+<div class="wrap">
+
+<h1>押题 · 反押题三篇</h1>
+<div class="sub">三轮换规律 × 三板斧 × 三个话题的可抄成品｜主题词 60 个 · 句式 24 条 · 成品 3 篇（各 150 词上下）</div>
+<div class="rule"></div>
+
+<nav>
+  <a href="#sec-predict--why">押题逻辑</a>
+  <a href="#sec-predict--a">模板 A</a>
+  <a href="#sec-predict--three">三板斧＝三问</a>
+  <a href="#sec-predict--words">主题词库</a>
+  <a href="#sec-predict--essays">三篇成品</a>
+  <a href="#sec-predict--b">模板 B·品质</a>
+  <a href="#sec-predict--policy">政策抓手</a>
+  <a href="#sec-predict--recite">背诵区</a>
+  <a href="#sec-predict--self">自检</a>
+</nav>
+
+<section class="card" id="sec-predict--why">
+  <h2><span class="num">0</span>押题逻辑：为什么是这三个<span class="tag">不是背三篇范文</span></h2>
+  <p class="lead">讲义给的是“押哪几个话题”，真正能提分的是背后的组合规则。</p>
+
+  <div class="lead2">
+    <b>① 三年一轮换：</b>23 文化 → 24 健康 → 25 消费 → 26 要么科技、要么文化回归、要么品质回归。轮换不是随机，是“避开上一年的热词”。
+  </div>
+  <div class="lead2 o">
+    <b>② 交叉考察：</b>不会孤立考“科技”，会考“科技＋养老”；不会孤立考“乡村振兴”，会考“乡村＋文化”或“乡村＋青年”。所以准备单位不是“话题”，是<b>话题 × 人群</b>。
+  </div>
+  <div class="lead2">
+    <b>③ 政策的间接考法：</b>文旅最热，但它不会直接考政策，会考“青年人＋文旅”；低碳多年没考，今年是热点，回马枪概率中等但值得防；乡村上一次是 23 年（村里赛龙舟＝乡村振兴＋文化）。
+  </div>
+
+  <table>
+    <tr><th>年份</th><th>考了什么</th><th>推到下一年</th></tr>
+    <tr><td>2023</td><td>文化（赛龙舟、传统节日）</td><td>文化用过 → 换健康</td></tr>
+    <tr><td>2024</td><td>健康（健康素养、锻炼）</td><td>健康用过 → 换消费</td></tr>
+    <tr><td>2025</td><td>消费（网购、支出结构）</td><td>消费用过 → 科技／文化回归／品质回归</td></tr>
+    <tr><td>2026 预测</td><td class="g">文旅（青年＋文旅）· 绿色生活（低碳回马枪）· 青年返乡（乡村＋青年）</td><td>三者都要求“交叉”，不考单一人群</td></tr>
+  </table>
+
+  <div class="pit"><b>别按“话题”背，按“交叉”备。</b>同一条模板句，把 <code>young travellers</code> 换成 <code>young people returning home</code>、把 <code>old towns</code> 换成 <code>villages</code>，就是另一篇。押题的性价比在于<b>一份模板打三个话题</b>，不是背三段范文。</div>
+</section>
+
+<section class="card" id="sec-predict--a">
+  <h2><span class="num">1</span>模板 A：三段骨架<span class="tag">社会现象 / 图文混合</span></h2>
+  <p class="lead">讲义原话：“第一段要写、第二段直接套、第三段跟市面上的万能模板有区别”。区别在哪，看下面的空位。</p>
+
+  <p><b>第一段 · 描述（先总后分，两句）</b></p>
+  <div class="sk">The picture shows <em>谁</em> <em>在做什么</em>, and the table below shows <em>图表在说什么</em>. According to the table, <em>起点数字</em> rose from <em>A</em> in <em>Y1</em> to <em>B</em> in <em>Y2</em>, an increase of about <em>X%</em>.</div>
+  <p class="hint">图用现在时（画面正在发生），表用过去时（统计已发生）。表格先写“变了多少”，不抄数字串。</p>
+
+  <p><b>第二段 · 原因（三板斧，三句）</b></p>
+  <div class="sk">First, the development of <em>具体的东西</em> has made it much easier for <em>谁</em> to <em>具体行为</em>. In addition, a growing <em>什么意识</em> has encouraged <em>the public / residents / young people</em> to <em>具体行为</em>, rather than stick to old habits and narrow views. Finally, the trend has been supported by <em>某项政策</em>, which has made <em>主题词</em> a national priority and a shared goal.</div>
+
+  <p><b>第三段 · 意义＋怎么办（四句）</b></p>
+  <div class="sk"><em>主题词</em> is meaningful, but it still needs care. Local governments should <em>具体措施 1</em> and <em>具体措施 2</em>, so that <em>谁</em> can <em>好处</em>. Residents, for their part, should <em>具体做法</em>. Only in this way can <em>主题词</em> <em>带来什么</em>.</div>
+
+  <div class="pit"><b>第三段才是分水岭。</b>万能模板第三段写“it is important and we should pay attention”，谁都写得出；讲义版第三段落在 <code>toilet / price / 过夜</code> 这种具体措施上，阅卷人一眼看出你懂这张图。</div>
+</section>
+
+<section class="card" id="sec-predict--three">
+  <h2><span class="num">2</span>三板斧其实就是三问<span class="tag">和 2.3 同一套判据</span></h2>
+  <p class="lead">这不是新方法，是 2.3“供给／意愿／门槛”在正面现象上的写法：三斧各补一个变量。</p>
+
+  <table>
+    <tr><th style="width:15%">这一斧</th><th style="width:20%">补的是哪个变量</th><th style="width:30%">必须落到这个短语</th><th>常见失败写法 → 改法</th></tr>
+    <tr>
+      <td><b>发展</b></td>
+      <td>供给侧：条件变了</td>
+      <td>has made it much <b>easier</b> for <em>谁</em> to <em>做什么</em></td>
+      <td class="r">“生活水平提高了”<br>→ 高铁通车 / 短视频能刷到 / 快递进了村</td>
+    </tr>
+    <tr>
+      <td><b>意识</b></td>
+      <td>意愿侧：动机变了</td>
+      <td>has <b>encouraged</b> <em>谁</em> to <em>具体行为</em></td>
+      <td class="r">“人们更重视了”<br>→ 愿意为体验多花钱 / 愿意分类 / 愿意留下</td>
+    </tr>
+    <tr>
+      <td><b>政策</b></td>
+      <td>制度侧：身份变了</td>
+      <td>has made <em>主题词</em> a <b>national priority</b> and a <b>shared goal</b></td>
+      <td class="r">“政府很支持”<br>→ 具体到规划、补贴、试点（可自编，见第 6 节）</td>
+    </tr>
+  </table>
+
+  <div class="lead2"><b>三斧能不能用，一句话检验：</b>把“发展”那半句的 <code>easier for 谁 to 做什么</code> 填满，填不出来就说明你还没找到具体条件，这一斧是空的。</div>
+
+  <p class="hint">讲义精髓：“具体行为一定要写得非常具体”“政策不会怎么办？可以编”。编的规矩在第 6 节，别写成假数字。</p>
+</section>
+
+<section class="card" id="sec-predict--words">
+  <h2><span class="num">3</span>主题词库<span class="tag">按话题备，不按年份背</span></h2>
+  <p class="lead">每个话题四个格子：对象词、条件词、行为词、评价词。写的时候从上往下取，句子自然具体。</p>
+
+  <h3 style="font-size:16px;margin:16px 0 4px">① 文旅（culture tourism）</h3>
+  <div class="chips">
+    <span class="chip v">cultural tourism</span><span class="chip v">heritage sites</span><span class="chip v">old towns / ancient streets</span><span class="chip v">local festivals</span><span class="chip v">intangible cultural heritage</span><span class="chip v">homestays</span>
+  </div>
+  <table>
+    <tr><th style="width:12%">格子</th><th>可抄词块</th></tr>
+    <tr><td>条件</td><td>high-speed rail · short-video platforms · online booking · direct trains to small towns</td></tr>
+    <tr><td>行为</td><td>photograph an old tea house · taste local food · book a homestay · stay overnight · post a short video</td></tr>
+    <tr><td>评价</td><td>authentic experience · a sense of place · bring old streets back to life · income for local families</td></tr>
+  </table>
+
+  <h3 style="font-size:16px;margin:16px 0 4px">② 绿色生活（green living）</h3>
+  <div class="chips">
+    <span class="chip v">low-carbon lifestyle</span><span class="chip v">green commuting</span><span class="chip v">waste sorting</span><span class="chip v">renewable energy</span><span class="chip v">energy-efficient appliances</span><span class="chip v">carbon neutrality</span>
+  </div>
+  <table>
+    <tr><th style="width:12%">格子</th><th>可抄词块</th></tr>
+    <tr><td>条件</td><td>bus and subway lines · bike lanes · recycling bins in every neighbourhood · charging piles for electric cars</td></tr>
+    <tr><td>行为</td><td>take public transport · sort household waste · bring reusable bags · buy energy-saving appliances</td></tr>
+    <tr><td>评价</td><td>cut emissions · cleaner air · a healthier city · pass a greener planet to the next generation</td></tr>
+  </table>
+
+  <h3 style="font-size:16px;margin:16px 0 4px">③ 青年返乡（rural revitalization）</h3>
+  <div class="chips">
+    <span class="chip v">rural revitalization</span><span class="chip v">returning to the countryside</span><span class="chip v">rural start-ups</span><span class="chip v">e-commerce in villages</span><span class="chip v">live-streaming farm produce</span>
+  </div>
+  <table>
+    <tr><th style="width:12%">格子</th><th>可抄词块</th></tr>
+    <tr><td>条件</td><td>paved roads · broadband · delivery services reaching villages · start-up subsidies</td></tr>
+    <tr><td>行为</td><td>open a homestay · sell local produce online · teach children in village schools · live-stream farm goods</td></tr>
+    <tr><td>评价</td><td>jobs close to home · less crowding in big cities · villages that keep their young people</td></tr>
+  </table>
+
+  <h3 style="font-size:16px;margin:16px 0 4px">④ 品质类（模板 B 用）</h3>
+  <div class="chips">
+    <span class="chip v">rational thinking</span><span class="chip v">a down-to-earth attitude</span><span class="chip v">a sense of social responsibility</span><span class="chip v">mental resilience</span>
+  </div>
+  <p class="hint">讲义原话：这四个“会写就行”。它们不进描述段，进第二段和第三段的判断句。</p>
+</section>
+
+<section class="card" id="sec-predict--essays">
+  <h2><span class="num">4</span>三篇成品<span class="tag">换词就能用</span></h2>
+  <p class="lead">每篇按模板 A 写满三段，数据为示意（考试按题面填）。带下划线的是能替换的词块。</p>
+
+  <h3 style="font-size:16.5px;margin:18px 0 6px">① 文旅热 · 青年＋老茶馆</h3>
+  <div class="essay">
+    <p><span class="pno">P1</span>The picture shows a young man <u>photographing an old tea house</u> in a small town, and the table below shows how many visitors the town has received. According to the table, the number of visitors rose from <u>1.2 million</u> in 2020 to <u>3.5 million</u> in 2024, an increase of nearly two hundred percent.</p>
+    <p><span class="pno">P2</span>Two developments may explain the trend. First, the development of <u>high-speed rail and short-video platforms</u> has made it much easier for <u>young travellers</u> to reach small towns: a one-minute clip about local food is often enough to send them there. In addition, a growing <u>taste for authentic experiences</u> has encouraged the public to <u>try local food and stay overnight</u>, rather than follow the same old routes. Finally, the trend has been supported by <u>cultural tourism policy</u>, which has made town tourism a national priority and a shared goal.</p>
+    <p><span class="pno">P3</span>Town tourism is meaningful, but it still needs care. Local governments should <u>upgrade public toilets, keep prices reasonable and improve transport</u>, so that visitors can stay longer. Residents, for their part, should <u>keep their old streets and local customs alive</u>. Only in this way can small towns attract visitors who come back.</p>
+  </div>
+  <table>
+    <tr><th style="width:14%">三斧</th><th>这一篇填了什么</th></tr>
+    <tr><td>发展</td><td>高铁＋短视频 → 年轻旅客到小镇变简单（附一个具体场景：刷到一条视频就出发）</td></tr>
+    <tr><td>意识</td><td>对真实体验的兴趣 → 愿意试本地菜、愿意住一晚</td></tr>
+    <tr><td>政策</td><td>文旅政策 → 小镇游成为国家优先事项</td></tr>
+  </table>
+
+  <h3 style="font-size:16.5px;margin:22px 0 6px">② 绿色生活 · 双表</h3>
+  <div class="essay">
+    <p><span class="pno">P1</span>The two tables show how people's daily choices have changed in a Chinese city. The first table shows that the share of people who <u>take public transport</u> rose from <u>38%</u> to <u>56%</u> between 2018 and 2024, while the share of car users fell from 45% to 31%. The second shows that households <u>sorting their waste</u> rose from <u>22%</u> to <u>71%</u> over the same period.</p>
+    <p><span class="pno">P2</span>Three factors may account for these changes. First, the development of <u>public transport and recycling facilities</u> has made green choices easy: a subway ride is now quicker than driving, and <u>sorting bins</u> stand in every neighbourhood. Second, growing <u>environmental awareness</u> has encouraged residents to <u>bring their own bags and buy energy-saving appliances</u> instead of sticking to old habits. Finally, these choices have been supported by <u>the national carbon-neutrality policy</u>, which has made green living a shared goal.</p>
+    <p><span class="pno">P3</span>This shift is encouraging. Local governments could <u>add bus routes, open more parks and subsidise green products</u>, while young people could <u>set an example in their own communities</u>. Only in this way can cities <u>cut emissions and become healthier places to live</u>.</p>
+  </div>
+
+  <h3 style="font-size:16.5px;margin:22px 0 6px">③ 青年返乡 · 图画＋表</h3>
+  <div class="essay">
+    <p><span class="pno">P1</span>The picture shows a young man <u>live-streaming farm produce</u> in his home village, with the caption "Back to the village". The table below shows that the number of young people returning to rural areas in the province rose from <u>30,000</u> in 2019 to <u>120,000</u> in 2024.</p>
+    <p><span class="pno">P2</span>Several factors may explain this return. First, better <u>roads, broadband and delivery services</u> have made it possible to <u>run a business from a village</u>. Second, a growing <u>sense of mission</u> among young people has encouraged them to <u>open homestays and sell local produce online</u>, rather than crowd into big cities. Finally, the <u>rural revitalization strategy</u> has supported these efforts, making rural start-ups a national priority.</p>
+    <p><span class="pno">P3</span>This trend matters for both villages and cities. Local governments should <u>improve schools and clinics in villages and offer low-interest loans</u> to young entrepreneurs, while villagers could <u>preserve their customs and welcome newcomers</u>. Only in this way can villages <u>keep their young people and thrive</u>.</p>
+  </div>
+</section>
+
+<section class="card" id="sec-predict--b">
+  <h2><span class="num">5</span>模板 B：双表与品质类<span class="tag">英一的表格＝借表格说现象</span></h2>
+  <p class="lead">讲义强调：英一的表格不是英二那种“读数据”，永远是“借表格说明背后的现象”。所以第二段是判断，不是描述。</p>
+
+  <div class="two">
+    <div class="box">
+      <h4>第二段换成“现象句”</h4>
+      <p>The tables suggest a broader change: people are turning from <em>quantity</em> to <em>quality</em>.</p>
+      <p>What the figures reflect is not simply <em>more spending</em> but <em>a different standard of choice</em>.</p>
+    </div>
+    <div class="box">
+      <h4>四个品质词的落点</h4>
+      <p><code>rational thinking</code> → 不跟风、看证据</p>
+      <p><code>down-to-earth attitude</code> → 肯从基础做起</p>
+      <p><code>sense of social responsibility</code> → 想到别人与环境</p>
+      <p><code>mental resilience</code> → 遇挫不崩</p>
+    </div>
+  </div>
+
+  <p><b>品质类第二段骨架</b></p>
+  <div class="sk">Three factors may explain this change. First, <em>条件的变化</em> has made it easier for <em>谁</em> to <em>做什么</em>. Second, growing <em>什么意识</em> has encouraged <em>谁</em> to <em>具体行为</em>. Finally, <em>评价性判断</em>: what the figures reflect is not simply <em>量的变化</em> but <em>质的追求</em> — and that is what makes <em>主题词</em> valuable today.</div>
+
+  <div class="pit"><b>品质类的最大陷阱：</b>通篇只夸“很重要”。判断句后面必须跟<b>图上的证据</b>（哪一项涨了、哪一项跌了），否则换成任何一张图都成立，就是空话。</div>
+</section>
+
+<section class="card" id="sec-predict--policy">
+  <h2><span class="num">6</span>政策抓手：能编，但要编得像<span class="tag">讲义：编不会撞，但要像</span></h2>
+  <p class="lead">“政策不会怎么办？可以编”——这句话要配三条边界，否则编出离谱的东西反而扣分。</p>
+
+  <table>
+    <tr><th style="width:16%">边界</th><th>说明</th><th style="width:34%">反例</th></tr>
+    <tr><td>① 编抓手，不编数字</td><td>政策名、方向、手段可以写；精确金额、百分比、年份不要造</td><td class="r">“政府投入 120 亿元”</td></tr>
+    <tr><td>② 与人／物对得上</td><td>文旅配厕所、价格、过夜；低碳配公交、分类、补贴；乡村配修路、贷款、学校</td><td class="r">文旅段写“减免企业所得税”</td></tr>
+    <tr><td>③ 不编机构与法律</td><td>写 <code>local governments</code>、<code>national policy</code> 这种通称</td><td class="r">“某省文旅厅 2024 年第 7 号文件”</td></tr>
+  </table>
+
+  <p><b>八类常用抓手（背这一列就够）</b></p>
+  <div class="chips">
+    <span class="chip">planning / pilot projects 规划与试点</span>
+    <span class="chip">subsidies / tax breaks 补贴与减免</span>
+    <span class="chip">standards and bans 标准与禁令</span>
+    <span class="chip">public facilities 公共设施</span>
+    <span class="chip">training programmes 培训</span>
+    <span class="chip">loans for start-ups 创业贷款</span>
+    <span class="chip">protection of heritage 遗产保护</span>
+    <span class="chip">publicity campaigns 宣传</span>
+  </div>
+  <p class="hint">这八类是通用抓手，不是讲义里那八条政策的原文（视频未逐条列出）；用的时候按话题取两条即可。</p>
+</section>
+
+<section class="card" id="sec-predict--recite">
+  <h2><span class="num">7</span>背诵区：三段骨架＋词块＋流程<span class="tag">只背骨架，不背范文</span></h2>
+
+  <p><b>A. 三段骨架（把空填满就能写）</b></p>
+  <div class="sk">P1 The picture shows <em>谁在做什么</em>, and the table shows <em>什么在变</em>. According to the table, <em>A</em> rose from <em>a</em> to <em>b</em>.</div>
+  <div class="sk">P2 First, the development of <em>具体条件</em> has made it easier for <em>谁</em> to <em>做什么</em>. In addition, growing <em>意识</em> has encouraged <em>谁</em> to <em>具体行为</em>. Finally, <em>政策</em> has made <em>主题词</em> a national priority.</div>
+  <div class="sk">P3 <em>主题词</em> is meaningful, but it needs care. Governments should <em>措施</em>, and residents should <em>做法</em>. Only in this way can <em>结果</em>.</div>
+
+  <p><b>B. 十二个万能动词短语（换主语即可）</b></p>
+  <div class="chips">
+    <span class="chip">make it easier for sb to do</span>
+    <span class="chip">encourage sb to do</span>
+    <span class="chip">rather than stick to old habits</span>
+    <span class="chip">has become a national priority</span>
+    <span class="chip">a shared goal</span>
+    <span class="chip">bring sth back to life</span>
+    <span class="chip">set an example</span>
+    <span class="chip">keep ... alive</span>
+    <span class="chip">attract visitors who come back</span>
+    <span class="chip">cut emissions</span>
+    <span class="chip">keep their young people</span>
+    <span class="chip">only in this way can ...</span>
+  </div>
+
+  <p><b>C. 考场 90 秒流程</b></p>
+  <table>
+    <tr><th style="width:18%">时间</th><th>做什么</th></tr>
+    <tr><td>0–20 秒</td><td>判话题属于哪一个（文旅／绿色／返乡／品质），挑 3 个词块</td></tr>
+    <tr><td>20–40 秒</td><td>第一段：总句＋图上两句，图上用现在时、表用过去时</td></tr>
+    <tr><td>40–70 秒</td><td>第二段：三斧各一句，每句必须落 <code>easier / encouraged / priority</code></td></tr>
+    <tr><td>70–90 秒</td><td>第三段：两个具体措施＋一句加强句</td></tr>
+  </table>
+</section>
+
+<section class="card" id="sec-predict--self">
+  <h2><span class="num">8</span>自检五问<span class="tag">写完逐条过</span></h2>
+  <table>
+    <tr><th style="width:34%">问</th><th>不合格的信号</th><th>改法</th></tr>
+    <tr><td>“发展”那一斧里，有具体的东西吗？</td><td class="r">living standard / economy / society 开头</td><td>换成高铁、短视频、快递、公交、宽带</td></tr>
+    <tr><td>“意识”后面跟的是行为，还是形容词？</td><td class="r">people pay more attention to ...</td><td>鼓励谁去做<em>什么</em>，动词要具体</td></tr>
+    <tr><td>政策能对上人／物吗？</td><td class="r">文旅段写税收、乡村段写地铁</td><td>按第 6 节的三条边界重选</td></tr>
+    <tr><td>第三段有具体措施吗？</td><td class="r">we should pay attention and improve</td><td>厕所、价格、过夜、补贴、公交、贷款</td></tr>
+    <tr><td>把图上数字删掉，这段还成立吗？</td><td class="r">仍然完全成立 → 说明没写图</td><td>每段至少回扣一个图上数字或对象</td></tr>
+  </table>
+
+  <div class="lead2 o"><b>一句话收尾：</b>押题押的不是三篇范文，是“三个话题 × 三个变量”的组合能力；模板把句子解决掉，剩下的力气全花在“具体”两个字上。</div>
+</section>
+
+<div class="foot">
+  依据 4.7《27 英一大作文反押题预测三篇》整理 · 英文句式为按讲义要点补全的可抄骨架，范文数据为示意 · 政策八类为抓手清单，非讲义原文
+</div>
+
+</div>
+
+</section>
+<section class="book-sec" id="sec-sort" data-num="5.1" data-title="新题型 · 排序" data-sub="五个空就是五处接缝：上一段末句 → 下一段首句" data-group="新题型">
+  <div class="sec-head"><div class="kicker">新题型</div><h2><span class="num">5.1</span>新题型 · 排序</h2><p>五个空就是五处接缝：上一段末句 → 下一段首句</p></div>
+
+<div class="wrap">
+
+  <header class="page">
+    <h1>新题型 · 排序（首尾对接）</h1>
+    <div class="sub">英语一 Part B · 5 空 × 2 分 ＝ 10 分 · <b>判据只有一条：上一句写完，作者会不会这么接着写</b> · 目标 10 分钟</div>
+  </header>
+
+  <nav>
+    <a href="#sec-sort--what">考什么</a>
+    <a href="#sec-sort--slots">三种空</a>
+    <a href="#sec-sort--move">唯一动作</a>
+    <a href="#sec-sort--rules">六类接缝</a>
+    <a href="#sec-sort--y2023">2023 全解</a>
+    <a href="#sec-sort--clock">10 分钟</a>
+    <a href="#sec-sort--trap">翻车点</a>
+    <a href="#sec-sort--check">自检</a>
+    <a href="#sec-sort--src">出处</a>
+  </nav>
+
+  <!-- 考什么 -->
+  <section class="card" id="sec-sort--what">
+    <div class="head"><span class="no">0</span><span class="topic">这题考的是接缝，不是全文</span></div>
+
+    <p class="lead"><b>① 五个空 ＝ 五处接缝。</b>一处接缝 ＝ 空左边那段的最末一句 ＋ 空右边那段的第一句。把它俩并排放，能顺着读下去就是答案。排序题不需要你把 A–H 全读懂，你需要把五处接缝对出来。</p>
+
+    <p class="lead" style="border-left-color:var(--amber)"><b>② "主题一样"不算接缝。</b>2023 那篇 A、C、D、H 全在讲黄石和摄影，主题全一样，顺序照样不能乱。判据不是"内容相关"，是<b>句子接得上</b>：代词有没有指代对象、名单有没有补全、时间有没有往前走。</p>
+
+    <p class="lead" style="border-left-color:var(--blue)"><b>③ 时间花在配对上，不花在阅读上。</b>通读一遍只为拿三样：主角是谁、时间线怎么走、每段大致在说什么。剩下的时间全用来划句、配对、回读。</p>
+  </section>
+
+  <!-- 三种空 -->
+  <section class="card" id="sec-sort--slots">
+    <div class="head"><span class="no">1</span><span class="topic">第一步：30 秒读 Directions，把五个空分成三种</span></div>
+
+    <p>题目方框里已经告诉你哪几段是给定的。2023 是这一种：</p>
+
+    <div class="hint" style="font-size:14px; color:#374151">
+      <span class="chain">
+        <span class="slot">41</span><span class="given">A</span><span class="slot">42</span><span class="given">E</span><span class="slot">43</span><span class="given">H</span><span class="slot">44</span><span class="slot">45</span>
+      </span>
+    </div>
+    <p class="legend">虚线框＝要你填；实线绿＝题目已给。也就是说：41 在最前，42 夹在 A 和 E 之间，43 夹在 E 和 H 之间，44、45 接在 H 后面。</p>
+
+    <table class="data">
+      <tr><th style="width:14%">空型</th><th style="width:26%">长什么样</th><th>需要过几道接缝</th></tr>
+      <tr>
+        <td><b>首空</b></td>
+        <td>空在全文最前，右边就是给定段</td>
+        <td><b>一道</b>：候选段末句 → 右边给定段的首句。（候选段自己是全文开头，不必管它前面）</td>
+      </tr>
+      <tr>
+        <td><b>中空</b></td>
+        <td>左右两边都是已知段（给定的，或已经定下来的）</td>
+        <td><b>两道</b>：左段末句 → 候选首句，候选末句 → 右段首句。两道都过才算锁定。</td>
+      </tr>
+      <tr>
+        <td><b>尾空</b></td>
+        <td>空在全文最后，左边是已知段</td>
+        <td><b>一道</b>：左段末句 → 候选首句。候选段自己是收尾，不必管它后面。</td>
+      </tr>
+    </table>
+
+    <p class="hint">帖子原话是「给定段落只有后面有空，就只划尾句」——对，但只对<b>给定段</b>成立。候选段两头都得划，否则你拿什么去对。</p>
+  </section>
+
+  <!-- 唯一动作 -->
+  <section class="card" id="sec-sort--move">
+    <div class="head"><span class="no">2</span><span class="topic">唯一动作：划 — 对 — 验</span></div>
+
+    <div class="flow">
+      <div><b>① 划</b>给定段的首尾句 ＋ 每个候选段的首尾句，一句不落。首句看它「接什么」，尾句看它「引出什么」。</div>
+      <div><b>② 对</b>把空左边的末句和空右边的首句并排，逐个候选问一句：<b>这句话之后，作者会不会这么写下去？</b></div>
+      <div><b>③ 验</b>填完从头读一遍，五处接缝读得顺才收工；读不顺就是有一处换了位。</div>
+    </div>
+
+    <p class="lead"><b>写几个：</b>每空 1 条硬线索就够；两条同时成立（帖子里叫「双重保险」）＝ 锁定，不再犹豫。示例：43 空 D 段两头都对上——开头 <span class="q">Throughout the trip</span> 接住 E 的行程，结尾 <span class="q">these vivid photographs</span> 接住 H 的 <span class="q">the images</span>。</p>
+
+    <h3>草稿纸就画这一张表（考场 30 秒画好，边做边填）</h3>
+    <table class="data">
+      <tr><th style="width:8%">空</th><th style="width:22%">左段末句关键词</th><th style="width:22%">右段首句关键词</th><th style="width:22%">候选</th><th>接缝类型</th></tr>
+      <tr><td class="c">41</td><td>—（首空）</td><td class="q">photographs</td><td class="c">B</td><td>同词复现 ＋ 概括→具体</td></tr>
+      <tr><td class="c">42</td><td class="q">The team included …</td><td class="q">The journey began …</td><td class="c">F</td><td>名单补全 ＋ 目的→启程</td></tr>
+      <tr><td class="c">43</td><td class="q">concluded the survey</td><td class="q">the images</td><td class="c">D</td><td>指代 ＋ 行程中</td></tr>
+      <tr><td class="c">44</td><td class="q">ought to be preserved</td><td class="q">The bill … Congress</td><td class="c">C</td><td>人物复现 ＋ 同义改写</td></tr>
+      <tr><td class="c">45</td><td class="q">has to be protected</td><td>—（尾空）</td><td class="c">G</td><td>同词复现（Congress）</td></tr>
+    </table>
+  </section>
+
+  <!-- 六类接缝 -->
+  <section class="card" id="sec-sort--rules">
+    <div class="head"><span class="no">3</span><span class="topic">六类接缝：什么算「接得上」</span></div>
+
+    <p class="hint">这张表是这张纸的核心。帖子里说的是「比对首尾句」，但没说对得上什么——下面六类就是"对得上"的定义，2023 那篇六类全用上了。</p>
+
+    <table class="data">
+      <tr><th style="width:12%">类型</th><th style="width:40%">长什么样</th><th>2023 实例（左段尾 → 右段头）</th></tr>
+      <tr>
+        <td><b>① 同词复现</b></td>
+        <td>同一个名词/动词原样再出现一次</td>
+        <td class="q">…came in the form of vivid <b class="hit">photographs</b>. → Last year marked the 150th anniversary of a series of Yellowstone <b class="hit">photographs</b>…</td>
+      </tr>
+      <tr>
+        <td><b>② 同义改写</b></td>
+        <td>近义词、同根词、上下位词换一个说法</td>
+        <td class="q">…that Yellowstone ought to be <b class="hit">preserved</b>. → …this is something that has to be <b class="hit">protected</b>.</td>
+      </tr>
+      <tr>
+        <td><b>③ 指代</b></td>
+        <td>this / these / the / those / its + 名词，必须有前文对象</td>
+        <td class="q">…<b class="hit">these vivid photographs</b> were another thing entirely. → Perhaps most importantly, <b class="hit">the images</b> provided documentary evidence…</td>
+      </tr>
+      <tr>
+        <td><b>④ 概括→具体</b></td>
+        <td>先给上位说法，下一段落到具体的人、事、数</td>
+        <td class="q">vivid photographs（照片这件事）→ a series of photographs <b>by</b> William Henry Jackson（谁拍的、哪一批）</td>
+      </tr>
+      <tr>
+        <td><b>⑤ 逻辑顺承</b></td>
+        <td>目的→启程、途中→结果、提出→证据、问题→对策、现象→原因</td>
+        <td class="q">were charged with capturing this astounding natural beauty（目的）→ The journey <b>officially began</b> in Ogden, Utah…（启程）</td>
+      </tr>
+      <tr>
+        <td><b>⑥ 时间 / 空间链</b></td>
+        <td>时间词往后走；行程地点按路线走</td>
+        <td class="q">Two centuries ago → Last year → on June 8, 1871 → That fall → Weeks after completing the expedition</td>
+      </tr>
+    </table>
+
+    <p class="pit"><b>反向判据：</b>只说得上"都在讲黄石""都在讲摄影"，不算接缝。真接缝必须能指到<b>一个具体的词</b>——哪一个代词、哪一个名词、哪一个时间词。指不出来，就是感觉，不是判据。</p>
+  </section>
+
+  <!-- 2023 -->
+  <section class="card" id="sec-sort--y2023">
+    <div class="head"><span class="no">4</span><span class="topic">2023 英语一排序：五处接缝走一遍</span></div>
+
+    <p>主角三个：<b>Jackson</b>（摄影师）、<b>Hayden</b>（地质调查局长，会走华盛顿关系）、<b>Moran</b>（画家）。时间线从「两百年前没人想到保护自然」走到「1872 年黄石成了世界第一座国家公园」。答案链：</p>
+
+    <div class="chain">
+      <span class="slot">41</span><span class="ans">B</span><span class="given">A</span>
+      <span class="slot">42</span><span class="ans">F</span><span class="given">E</span>
+      <span class="slot">43</span><span class="ans">D</span><span class="given">H</span>
+      <span class="slot">44</span><span class="ans">C</span>
+      <span class="slot">45</span><span class="ans">G</span>
+    </div>
+    <p class="legend">读法：41 填 B，接着是 A；42 填 F，接着是 E；43 填 D，接着是 H；44 填 C，45 填 G。全文顺序＝B A F E D H C G。</p>
+
+    <h3>41 · 首空 → B</h3>
+    <div class="seam">
+      <div class="bar"><b>41</b><span>首空，只需一道接缝</span><span>判据：同词复现 ＋ 概括→具体 ＋ 时间起点</span></div>
+      <div class="body">
+        <p class="side"><span class="tag">右·A首</span>Last year marked the 150th anniversary of a series of <b class="hit">Yellowstone photographs</b> by the renowned landscape photographer William Henry Jackson.</p>
+        <p class="side"><span class="tag">B尾</span>…and recognizing the magnificence of the Yellowstone region in particular—came in the form of vivid <b class="hit">photographs</b>.</p>
+        <div class="why"><b>为什么是 B：</b>B 尾把话题收到「照片」上，A 首立刻点名「哪一批照片、谁拍的」——这是概括到具体。再加 B 首的 <span class="q">Two centuries ago</span> 正好是全文的时间起点，首空只有它能当开头。</div>
+      </div>
+    </div>
+
+    <h3>42 · 中空 → F</h3>
+    <div class="seam">
+      <div class="bar"><b>42</b><span>夹在 A 与 E 之间，两道接缝都要过</span><span>判据：名单补全 ＋ 目的→启程</span></div>
+      <div class="body">
+        <p class="side"><span class="tag">左·A尾</span>The <b class="hit">team</b> included a meteorologist, a zoologist, a mineralogist, and an agricultural statistician.</p>
+        <p class="side"><span class="tag">F中</span>In addition to the entourage of scientists, the <b class="hit">team</b> also included artists: Painter Thomas Moran and photographer William Henry Jackson were <b class="hit">charged with capturing</b> this astounding natural beauty and sharing it with the world.</p>
+        <p class="side"><span class="tag">右·E首</span>The <b class="hit">journey</b> officially began in Ogden, Utah on June 8, 1871.</p>
+        <div class="why"><b>为什么是 F：</b>左边 A 尾刚报完科学家的名单，F 接着说「除了科学家，队伍里还有艺术家」——名单补全；F 尾说这些人「被派去把美景拍下来、传出去」是这一趟的<b>目的</b>，E 首才「正式启程」。目的在前，启程在后；反过来就成了「先出发再决定去干什么」。</div>
+      </div>
+    </div>
+
+    <h3>43 · 中空 → D</h3>
+    <div class="seam">
+      <div class="bar"><b>43</b><span>夹在 E 与 H 之间</span><span>判据：行程中 ＋ 指代（the images）</span></div>
+      <div class="body">
+        <p class="side"><span class="tag">左·E尾</span>That fall, they concluded the survey in Fort Bridger, Wyoming.</p>
+        <p class="side"><span class="tag">D首</span>Throughout the <b class="hit">trip</b>, Jackson juggled multiple cameras and plate sizes…</p>
+        <p class="side"><span class="tag">D尾</span>…<b class="hit">these vivid photographs</b> were another thing entirely.</p>
+        <p class="side"><span class="tag">右·H首</span>Perhaps most importantly, <b class="hit">the images</b> provided documentary evidence…</p>
+        <div class="why"><b>为什么是 D：</b>两头都对上——头 <span class="q">Throughout the trip</span> 落在 E 的行程里（启程之后、结束之前）；尾 <span class="q">these vivid photographs</span> 要给 H 首的 <span class="q">the images</span> 提供指代对象。两条同时成立，这就是「双重保险」。</div>
+      </div>
+    </div>
+
+    <h3>44 · 中空 → C</h3>
+    <div class="seam">
+      <div class="bar"><b>44</b><span>夹在 H 与 45 之间</span><span>判据：人物复现（Hayden）＋ 同义改写（preserved→protected）</span></div>
+      <div class="body">
+        <p class="side"><span class="tag">左·H尾</span>…along with colleagues at government agencies like the Department of the Interior that Yellowstone ought to be <b class="hit">preserved</b>.</p>
+        <p class="side"><span class="tag">C首</span>As an effective Washington operator, <b class="hit">Hayden</b> sensed that he could capitalize on the expedition's stunning visuals.</p>
+        <p class="side"><span class="tag">C尾</span>…really hit home that this is something that has to be <b class="hit">protected</b>.</p>
+        <div class="why"><b>为什么是 C：</b>H 尾说到「该保护」，下一步自然是「谁来推动」——C 首的 Hayden 正是这个人，而且 <span class="q">Washington operator</span> 回扣了 H 里的 Senators and Representatives。C 尾把 <span class="q">preserved</span> 换成 <span class="q">protected</span>，为 45 空递出关键词。</div>
+      </div>
+    </div>
+
+    <h3>45 · 尾空 → G</h3>
+    <div class="seam">
+      <div class="bar"><b>45</b><span>尾空，只需一道接缝</span><span>判据：同词复现（Congress）＋ 首尾闭环</span></div>
+      <div class="body">
+        <p class="side"><span class="tag">左·C尾</span>…this is something that has to be <b class="hit">protected</b>.</p>
+        <p class="side"><span class="tag">G首</span>The <b class="hit">bill</b> proved largely popular and sailed through <b class="hit">Congress</b> with large majorities in favor.</p>
+        <p class="side"><span class="tag">G尾</span>…the Senate and House passed <b class="hit">legislation protecting</b> Yellowstone in early 1872.</p>
+        <div class="why"><b>为什么是 G：</b>C 段里已经出现了 <span class="q">each member of Congress</span>，G 首的 Congress 接着这一条；而且 G 自己首尾闭环——<span class="q">bill</span> 进来，<span class="q">legislation protecting</span> 出去，正好收全文。</div>
+      </div>
+    </div>
+
+    <p class="hint">注意 42 和 43 最容易互换：F 和 D 都像「讲行程」。区别在 F 尾是目的（还没出发）、D 首是 <span class="q">Throughout the trip</span>（已经在路上）。接缝要对到「出发前 / 出发后」这一层，不能只对到「都在讲这趟旅行」。</p>
+  </section>
+
+  <!-- 10 分钟 -->
+  <section class="card" id="sec-sort--clock">
+    <div class="head"><span class="no">5</span><span class="topic">考场 10 分钟怎么分</span></div>
+
+    <table class="data">
+      <tr><th style="width:16%">时间</th><th style="width:26%">干什么</th><th>不许干什么</th></tr>
+      <tr><td class="c">0:00–0:30</td><td>读 Directions，画方框，标出首空/中空/尾空</td><td>别急着读 A 段</td></tr>
+      <tr><td class="c">0:30–3:00</td><td>通读 A–H：主角是谁、时间线怎么走、每段一句话</td><td>不查生词、不逐句翻译</td></tr>
+      <tr><td class="c">3:00–4:30</td><td>划句：给定段首尾 ＋ 每个候选段首尾，一句不落</td><td>不能只划给定段</td></tr>
+      <tr><td class="c">4:30–8:30</td><td>对接：先做首空、尾空（一道接缝），再做中空；定一个划掉一个</td><td>别一上来啃中间最难的那空</td></tr>
+      <tr><td class="c">8:30–10:00</td><td>回读全篇，检查五处接缝、有没有重复用段</td><td>不能省，剩两空互换全靠这一步</td></tr>
+    </table>
+
+    <p class="hint">帖子里说 2018 那篇「公认近年最难，15 分钟也能全对」——2018 的解法它一个字没给。稳妥按 <b>12–15 分钟</b>留预算，10 分钟是理想值。</p>
+  </section>
+
+  <!-- 翻车点 -->
+  <section class="card" id="sec-sort--trap">
+    <div class="head"><span class="no">6</span><span class="topic">六个翻车点</span></div>
+
+    <p class="pit"><b>① 只划给定段。</b>给定段是推理的<b>起点</b>，不是答案来源。真正要拿来对的，是八个候选段的头和尾——不划，你就只能凭印象猜。</p>
+    <p class="pit"><b>② 按「内容好像相关」选。</b>A、C、D、H 全在讲黄石摄影，主题一样，顺序照错。接缝要指到一个具体的词。</p>
+    <p class="pit"><b>③ 先啃中空。</b>中空两道接缝，最费时间；首空、尾空只要一道，先做先把分拿到手，还能反推出邻居。</p>
+    <p class="pit"><b>④ 剩两个空互换。</b>两个空都「说得通」时，一定有一处指代或时间对不上。回读那一处接缝，不要靠感觉。</p>
+    <p class="pit"><b>⑤ 同一个字母用两次。</b>选项只能用一次。每定一个就把该字母从候选里划掉，顺手。</p>
+    <p class="pit"><b>⑥ 把新题型当阅读做。</b>全篇读完再开始，时间就没了。这题是配对题，先划句后理解，理解不了也能对。</p>
+  </section>
+
+  <!-- 自检 -->
+  <section class="card" id="sec-sort--check">
+    <div class="head"><span class="no">7</span><span class="topic">自检与同族题型</span></div>
+
+    <p class="lead" style="border-left-color:var(--red)"><b>复现测试：</b>把答案盖住，只留 41–45 的方框和 A、E、H 三段，你能不能在 10 分钟内把 B F D C G 放回去，并且每一处都说得出「哪个词接哪个词」？说得出＝会了；说得出但慢＝缺划句；说不清＝还停在「感觉相关」。</p>
+
+    <table class="data">
+      <tr><th style="width:22%">题型</th><th style="width:30%">接缝在哪</th><th>判据</th></tr>
+      <tr><td><b>排序</b>（本节）</td><td>段与段之间</td><td>上一段尾句 → 下一段首句，六类线索</td></tr>
+      <tr><td>七选五</td><td>一段之内：空前、空后</td><td>空后一句的作者会怎么接；空是段首就看它管不管后面整段</td></tr>
+      <tr><td>小标题</td><td>整段与标题之间</td><td>段落主旨的<b>概括</b>，不是某一个词的重合</td></tr>
+    </table>
+    <p style="margin:0">三种备选题型里，只有排序是「整篇结构」题——它考的是篇章顺序，所以判据在段与段之间；另两种都在段内。</p>
+  </section>
+
+  <!-- 出处 -->
+  <section class="card" id="sec-sort--src">
+    <div class="head"><span class="no">8</span><span class="topic">出处与判词</span></div>
+
+    <p><b>原始帖子：</b>小红书「英语一：新题型之排序【10分大法】技巧奉上orz」（@暴柠小猫Vivian，2024-12）。<br>
+    帖子给的：① 手写总图（略读 → 划 A/E/H 首尾 → 按首尾对接 → 单独分析靠 keywords）；② 2023 真题的标注与答案链 41B–42F–43D–44C–45G；③ 6 张图里的后 3 张是跟学生的微信反馈，属于课程引流，与技巧无关。</p>
+
+    <p><b>这份笔记补了什么：</b>帖子写的是<b>动作</b>（划首尾、比对），没写<b>判据</b>（什么算对得上）。上面六类接缝、三种空型、草稿纸表、翻车点，是照着 2023 原文逐句核出来的，不是帖子里的原话。</p>
+
+    <p style="margin:0"><b>一句判词：</b>「10分大法」的干货就是<b>首尾对接</b>四个字，10 分钟是理想值；它自己承认 2018 最难那篇 15 分钟全对，但没给解法。这张纸按 12–15 分钟用，别按 10 分钟。</p>
+  </section>
+
+</div>
+
+</section>
 <section class="book-sec" id="sec-drill" data-num="练" data-title="描述段专项 1 · 线上购药" data-sub="反向双组柱状：先做，再展开答案" data-group="练习">
   <div class="sec-head"><div class="kicker">练习</div><h2><span class="num">练</span>描述段专项 1 · 线上购药</h2><p>反向双组柱状：先做，再展开答案</p></div>
 
@@ -4632,7 +5286,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 </section>
     <details class="howto">
       <summary>这本手册怎么维护（以后加新章节）</summary>
-      <p>正文全部来自 <code>笔记/</code> 与 <code>题目/</code> 下的单页 HTML，本文件是它们合并、加外壳后的产物，共 12 节。<b>加新章节只要两步</b>：把新页面丢进 <code>笔记/</code>（文件名以编号开头，如 <code>4.1-xxx.html</code>），然后重跑：</p>
+      <p>正文全部来自 <code>笔记/</code> 与 <code>题目/</code> 下的单页 HTML，本文件是它们合并、加外壳后的产物，共 14 节。<b>加新章节只要两步</b>：把新页面丢进 <code>笔记/</code>（文件名以编号开头，如 <code>4.1-xxx.html</code>），然后重跑：</p>
       <pre>python _tools/build_book.py</pre>
       <p>脚本会自动扫描目录、按编号排序、按关键词归组（标题含「原因」进第二段，含「评论／建议」进第三段，在 <code>题目/</code> 里进练习，其余进第一段），并把样式作用域限定在该节内，不会污染别的节。要精确控制顺序与分组，就在 <code>BOOK</code> 列表里显式写一行。</p>
     </details>
@@ -4641,7 +5295,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 
 <button class="backtop" id="backtop" title="回到顶部">↑</button>
 
-<footer>共 12 节 · 生成于 2026-12-09 01:05 · 单文件，离线可读，A4 可直接打印</footer>
+<footer>共 14 节 · 生成于 2026-12-09 01:36 · 单文件，离线可读，A4 可直接打印</footer>
 
 <script>
 (function(){
