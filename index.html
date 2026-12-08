@@ -4641,7 +4641,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 
 <button class="backtop" id="backtop" title="回到顶部">↑</button>
 
-<footer>共 12 节 · 生成于 2026-12-09 00:59 · 单文件，离线可读，A4 可直接打印</footer>
+<footer>共 12 节 · 生成于 2026-12-09 01:05 · 单文件，离线可读，A4 可直接打印</footer>
 
 <script>
 (function(){
@@ -4758,7 +4758,10 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
         document.getElementById(last).scrollIntoView();
       });
     }
-    if(!location.hash){ window.scrollTo(0, 0); }
+    if(!location.hash){
+      window.scrollTo(0, 0);
+      window.addEventListener('load', function(){ window.scrollTo(0, 0); });
+    }
   }catch(e){}
 })();
 </script>
