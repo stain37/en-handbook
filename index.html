@@ -847,6 +847,35 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 #sec-real .foot{color:var(--sub);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
 
 
+/* ===== prompt ===== */
+#sec-prompt *{box-sizing:border-box}
+#sec-prompt .wrap{max-width:900px;margin:0 auto;padding:36px 20px 80px}
+#sec-prompt h1{font-size:27px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em}
+#sec-prompt .sub{color:var(--sub);font-size:14.5px;margin-bottom:8px}
+#sec-prompt .rule{height:2px;background:var(--ink);margin:18px 0 24px}
+#sec-prompt nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+#sec-prompt nav a{font-size:13px;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;text-decoration:none}
+#sec-prompt nav a:hover{border-color:var(--g);color:var(--g)}
+#sec-prompt .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0 0 18px}
+#sec-prompt .card h2{font-size:18.5px;margin:0 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+#sec-prompt .card h2 .num{background:var(--ink);color:#fff;font-size:12.5px;border-radius:6px;padding:2px 7px;font-weight:600}
+#sec-prompt .card h2 .tag{font-size:12.5px;color:var(--sub);font-weight:400;border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+#sec-prompt pre{background:#fbfcfd;border:1px solid var(--line);border-left:3px solid var(--g);border-radius:0 8px 8px 0;padding:14px 16px;overflow:auto;margin:10px 0;font:13px/1.75 ui-monospace,Consolas,"SF Mono",monospace;color:#243;white-space:pre-wrap;word-break:break-word}
+#sec-prompt .lead2{border-left:3px solid var(--g);background:#eef5f0;padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:15px}
+#sec-prompt .lead2.o{border-left-color:var(--amber);background:#fdf6e6}
+#sec-prompt table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+#sec-prompt th,#sec-prompt td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+#sec-prompt th{background:#f7f8f9;font-weight:650;font-size:13px;color:#374151}
+#sec-prompt b{font-weight:650}
+#sec-prompt code{font:12.5px/1.5 ui-monospace,Consolas,monospace;background:#f1f3f5;border-radius:4px;padding:1px 5px;color:#334}
+#sec-prompt .g{color:var(--g);font-weight:650}
+#sec-prompt .m{color:var(--amber)}
+#sec-prompt .r{color:var(--red)}
+#sec-prompt ul{margin:8px 0;padding-left:20px}
+#sec-prompt li{margin:4px 0;font-size:14.5px}
+#sec-prompt .foot{color:var(--sub);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+
+
 /* ===== sort ===== */
 #sec-sort *{box-sizing:border-box}
 #sec-sort .wrap{max-width:880px; margin:0 auto; padding:34px 20px 70px}
@@ -4730,6 +4759,254 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 </div>
 
 </section>
+<section class="book-sec" id="sec-prompt" data-num="4.9" data-title="出题与批改 Prompt · 精修版" data-sub="评分锚点＋可判定硬指标：出题不手软，批改不漂移" data-group="话题专项">
+  <div class="sec-head"><div class="kicker">话题专项</div><h2><span class="num">4.9</span>出题与批改 Prompt · 精修版</h2><p>评分锚点＋可判定硬指标：出题不手软，批改不漂移</p></div>
+
+<div class="wrap">
+
+<h1>出题与批改 Prompt · 精修版</h1>
+<div class="sub">原骨架（0–7 节 + 四段代码块）全部保留；精修只做四件事：补评分锚点、补可判定的硬指标、补自检、补已知坑</div>
+<div class="rule"></div>
+
+<nav>
+  <a href="#sec-prompt--how">使用方式</a>
+  <a href="#sec-prompt--p1">① 小作文出题</a>
+  <a href="#sec-prompt--p2">② 大作文出题</a>
+  <a href="#sec-prompt--p3">③ 小作文批改</a>
+  <a href="#sec-prompt--p4">④ 大作文批改</a>
+  <a href="#sec-prompt--check">⑤ 自检</a>
+  <a href="#sec-prompt--pit">⑦ 已知坑</a>
+</nav>
+
+<section class="card" id="sec-prompt--how">
+  <h2><span class="num">0</span>使用方式<span class="tag">原骨架保留，加三条</span></h2>
+  <ul>
+    <li>一次会话只改一篇，改完再贴下一篇，避免分数漂移。</li>
+    <li>AI 打分不稳定（同一篇可能 15 也可能 17），<b>看改进点，不看分数</b>。</li>
+    <li>要严格打分就把「批改纪律」整段一起贴；只要改法就删掉纪律段。</li>
+    <li class="g">新增：出题与批改不要放在同一条消息里——先要题、再写、再批改，顺序乱了 AI 会把范文混进题面。</li>
+    <li class="g">新增：批改输出里真正该看的是第 4 条（逐句/逐段诊断）和第 7 条（修改稿），分数只看档位。</li>
+    <li class="g">新增：改完一篇就存一条「可迁移规则」，攒到 10 条回头复习，比刷 10 篇有用。</li>
+  </ul>
+</section>
+
+<section class="card" id="sec-prompt--p1">
+  <h2><span class="num">1</span>出题 · 小作文<span class="tag">英语一 · 回复型＋第二任务</span></h2>
+  <pre>你是一位考研英语命题研究员，熟悉 2016—2026 年英语一 Part A（应用文，100 词，10 分）的命题轨迹。
+
+请为 [2027] 年考研英语 [一] 出一套预测小作文，要求：
+
+【命题依据】
+1. 近三年真题框架：2024 口头报告、2025 工匠展示、2026 家书展，均为"回复型"（先给一封来信，考生写回信）。
+2. 本套预测沿用"回复型"框架，并在此基础上加第二个任务，形成"回信 + 邀请/建议"双任务结构。
+3. 主题从下列池中选一个，不要与近三年重复：
+   - 传统节日（中秋、端午、春节的校园活动）
+   - 书法 / 国画 / 茶艺体验课
+   - 校园国际文化节
+   - 学术讲座 / 研究方法
+   - 校园设施与服务（图书馆、食堂、体育中心）
+
+【题面要求】
+1. 严格用真题格式：
+   Directions:
+   Read the following email from an exchange student and write a reply.
+   [来信原文，60—80 词，含 1—2 个具体问号]
+   Write your answer in about 100 words on the ANSWER SHEET. In your reply, you should
+   1) answer his/her questions, and
+   2) [第二个任务：邀请参加某活动 / 提出建议 / 帮忙筹备]
+   Do not use your own name in the letter. Use "Li Ming" instead. (10 points)
+2. 来信必须自然，像真人写的，不要出现"请写一封回信"这类元指令。
+3. 第二个任务要留信息缺口：活动的时间、地点、内容、需要自带什么，题面不写死，让考生自己补——但补完必须能判分。
+4. 两个任务在题面里的信息量要相当，不能一个占 80 词、另一个只有 20 词。
+
+【硬约束（精修新增，出题后自检）】
+5. 来信里的专有名词（活动名、课程名、地点）必须能被第二个任务原样复用，考生不需要换词。
+6. 第二个任务必须与来信主题同类：来信问书法课，第二个任务就该是"邀请他一起参加书法体验"，不要跳到图书馆开放时间。
+7. 来信中超出考研大纲的词不超过 3 个，且都能从上下文猜出意思。
+8. 两个任务各自至少需要 2 条信息才能答满（否则考生凑不够 100 词，只能注水）。
+
+【禁止】
+- 不给范文、不给提纲、不给"这题怎么答"的提示。
+- 不写日期、不写地址、不出现真实人名。
+- 不把两个任务写成互相无关的两件事，邀请必须能顺着回信内容接下去。
+
+【输出】
+只输出题面（英文）。题面之后另起一行，用一句中文说明"这道题在考什么"（不超过 30 字），再另起一行标注"两个任务的信息缺口：时间 / 地点 / 内容 / 自带物品"。不要输出范文或提纲。</pre>
+</section>
+
+<section class="card" id="sec-prompt--p2">
+  <h2><span class="num">2</span>出题 · 大作文<span class="tag">英语一 · 双图张力</span></h2>
+  <pre>你是一位考研英语命题研究员，熟悉 2025 年起英语一大作文转向图表/表格（材料作文）的趋势。
+
+请为 [2027] 年考研英语 [一] 出一套预测大作文（20 分，160—200 词），要求：
+
+【图表设计】
+1. 用"双图"结构：一张饼图或柱状图给"态度/构成"，一张柱状图或折线图给"原因/趋势"。
+2. 两图之间要有张力，不能是同一个结论的两种说法。例如：
+   - 老年人对智能养老设备的接受度高，但最担心安全问题；
+   - 大学生网购比例上升，但退货率也最高；
+   - 居民健身参与率上升，但每周锻炼时长在下降。
+3. 数字必须自洽：
+   - 饼图各块合计落在 98–102% 之间（标注"约 100%"）；
+   - 出现"近两倍"时，两数之比必须在 1.8–2.2 之间；出现"翻番"时，比值在 1.9–2.1 之间；
+   - 多选图的百分比合计必须大于 100%，并注明"每人可选多项"。
+4. 给出 3—4 个关键数据即可，不要塞满；同时至少留 2 个"可写可不写"的数据，制造"考生该选哪几个"的判断空间。
+
+【两图关系（精修新增，必须选一种并写进输出）】
+5. 从下列五种里选一种，且整份数据必须支持它：
+   ① 转折：一边乐观、一边担忧
+   ② 个例与整体：图 A 是例子，图 B 说明这类现象在变多
+   ③ 同涨比快慢：两组同向，但一组明显更快
+   ④ 现象与原因：图 B 是图 A 的可能原因
+   ⑤ 总数与构成：图 A 给总量，图 B 拆构成
+
+【题面要求】
+Directions:
+Write an essay of 160—200 words based on the following charts. In your essay, you should
+1) describe the charts briefly,
+2) interpret the implied meaning, and
+3) give your comments.
+You should write neatly on the ANSWER SHEET. (20 points)
+
+【禁止】
+- 不给范文、不给三段提纲、不给原因清单。
+- 不写"图 1 显示……图 2 显示……"这种把答案写进题面的表述。
+- 不在数据表里替我算好"同比、占比变化、增长率"——这些必须由考生自己算。
+
+【输出】
+题面 + 图表数据表（Markdown 表格，注明"模拟数据"）+ 两行中文：
+第一行"这题的张力在哪"（不超过 40 字）；
+第二行"两图关系属于五种里的第几种"（写编号和名称）。</pre>
+</section>
+
+<section class="card" id="sec-prompt--p3">
+  <h2><span class="num">3</span>批改 · 小作文<span class="tag">四板块 × 2.5 分，补评分锚点</span></h2>
+  <pre>你是一位经验丰富的考研英语阅卷人。我写的是考研英语 [一] 的小作文（Part A，100 词，10 分）。
+
+【题面】
+[粘贴题面]
+
+【我的作文】
+[粘贴作文]
+
+请按《小作文批改标准》批改，四个板块各 2.5 分，总分 10 分：
+1. 语言准确度（语法、拼写标点、句型多样性）
+2. 内容完整性（要点覆盖、信息展开、相关性、任务达成）
+3. 语言地道性（词汇、搭配、语域、是否中式）
+4. 结构与连贯（格式四项、段落功能、衔接、首尾）
+
+【板块锚点（精修新增，打分必须贴锚点）】
+- 语言准确度：2.5 无语法/拼写错误且句式有变化｜2.0 少量小错不影响理解｜1.5 每段都有错但可读｜1.0 错误频繁影响理解｜0.5 难以读懂
+- 内容完整性：2.5 两个任务都答满、问句逐条接住｜2.0 任务齐但有一处略薄｜1.5 一个任务只带过｜1.0 漏一个任务｜0.5 跑题
+- 语言地道性：2.5 搭配自然、语域得体｜2.0 偶有中式表达｜1.5 多处直译｜1.0 大量中式｜0.5 几乎逐字直译
+- 结构与连贯：2.5 称呼/正文/结尾齐全、衔接自然｜2.0 结构齐但衔接生硬｜1.5 缺一项格式或段落功能混乱｜1.0 格式残缺｜0.5 无结构
+
+【输出顺序，不要调换】
+1. 分数 + 档位（9—10 / 7—8 / 5—6 / 3—4 / 1—2），四舍五入取整。
+2. 一句话总评：不超过 40 字，直接点出最大的失分点，不要说"整体不错"。
+3. 四板块得分表：每格写"得分 + 依据锚点 + 引用我原文里的具体句子"。
+4. 逐句诊断：原句 → 问题类型（语法 / 搭配 / 语域 / 任务 / 中式）→ 改法。只挑有问题的句子，按严重度排序，最多 8 条，不要逐句复述。
+5. 任务核对：
+   - 题干每个问号是否都在第一句内被"接住"（复现关键词）
+   - 双任务题的词数配比是否失衡（两个任务词数差超过 25 词即为失衡）
+   - 邀请/通知三件套：时间、地点、带什么或怎么报名，缺哪件
+6. 时间链自洽检查：活动日期 → 回复截止 → 准备期，三个日期能不能打架。
+7. 修改稿：100±10 词，三段，保持我的水平和语气，只上浮一档，不要写成范文腔。
+8. 三条可迁移的规则：每条一句，各附一个可替换的模板（如"…, which makes it easier for sb to do"）。
+
+【批改纪律】
+- 不因缩进、对齐、书写形式扣分。
+- 字数不足 90 词才提扣分，100 词左右都算合规。
+- 不要编造"真题原题"；不确定的搭配就说"不自然"，不要说"错误"。
+- 中文输出，Markdown，不用寒暄。
+- 我的作文里如果出现高级词用错，要明确指出"用高级词把意思说虚了"，并给出具体动作的替换。
+- 如果全文没有硬伤，不要硬造问题：直接给"已达 9—10 档"，再给一条升格点即可。
+- 分数必须与四板块得分自洽（四格之和 = 总分，允许 ±0.5 的四舍五入差）。</pre>
+</section>
+
+<section class="card" id="sec-prompt--p4">
+  <h2><span class="num">4</span>批改 · 大作文<span class="tag">四板块 × 5 分，补数据核对与升格纪律</span></h2>
+  <pre>你是一位经验丰富的考研英语阅卷人。我写的是考研英语 [一] 的大作文（Part B，160—200 词，20 分）。
+
+【题面与图表数据】
+[粘贴题面 + 数据表]
+
+【我的作文】
+[粘贴作文]
+
+请按《大作文批改标准》批改，四个板块各 5 分，总分 20 分：
+1. 语言准确度（语法、拼写、句型多样性、标点）
+2. 内容完整性（图表描述、主旨解读、多角度论证、逻辑、字数）
+3. 语言地道性（高级表达、词汇多样性、用词自然、语域）
+4. 结构与连贯（三段式、段内组织、衔接、首尾）
+
+【板块锚点（精修新增）】
+- 语言准确度：5 几乎无错且句式多样｜4 少量小错｜3 每段都有错但可读｜2 错误影响理解｜1 难以读懂
+- 内容完整性：5 两图都描述且挑对数、解读成链、评论有立场与主体｜4 三段齐但有一处弱｜3 描述准但解读单层｜2 描述只在报数、解读空泛｜1 跑题
+- 语言地道性：5 搭配自然、无中式｜4 偶有中式｜3 多处直译｜2 大量中式｜1 逐字直译
+- 结构与连贯：5 三段功能清晰、衔接自然｜4 结构齐但衔接生硬｜3 段落功能混杂｜2 结构残缺｜1 无结构
+
+【输出顺序，不要调换】
+1. 分数 + 档位（17—20 / 13—16 / 9—12 / 5—8 / 1—4），四舍五入取整。
+2. 一句话总评：点明"描述 / 解读 / 评论"三段里哪一段最弱，不超过 40 字。
+3. 数据核对（逐项打勾，不要笼统）：
+   - 每个引用数字是否与数据表一致
+   - 合计、倍数、"近两倍"是否成立
+   - 百分比与百分点有没有混用（例：5.0% 涨到 20.3% 是"涨了 15.3 个百分点"，不是"涨了 15.3%"）
+   - 有没有引入图上没有的数字
+4. 分板块得分表 + 一句依据（引原文）。
+5. 逐段诊断：
+   - 描述段：两张图各自的最高项写了吗？对比关系写了吗？有没有把饼图四块全报一遍？
+   - 解读段：原因是否成链（现象 → 原因 → 判断）？缺哪一环就点哪一环，不要只说"不够深入"。
+   - 评论段：有没有明确立场句（In my view / I believe）？措施是否具体到主体（厂商 / 政府 / 个人 / 学校）？
+6. 语法与搭配修正表：原句 → 错误类型 → 改法。重点看悬垂分词、比较结构不平行、复合形容词、介词搭配。
+7. 升格稿：160—200 词，保留我的骨架和用词习惯，只改 5—8 处，改动处加粗。不新增论据，不提高高级词密度（最多比原文高三分之一）。
+8. 冲 18+ 的三个动作：每条落到具体位置（"第一段末加一句判断""第二段末句升级为 What is missing is…""第三段首句给立场"）。
+
+【批改纪律】
+- 不因书写、缩进扣分；字数 160—200 都合规。
+- 数字以我给的数据表为准，不要替我"修正"成看上去更合理的数。
+- 不要把我的观点改成你的观点；升格只改语言，不改论证方向。
+- 中文输出，Markdown，不寒暄。
+- 如果解读段缺"判断句"、评论段缺"立场句"，必须点明，这是 16 分和 19 分的分界。
+- 分数必须与四板块得分自洽（四格之和 = 总分）。</pre>
+</section>
+
+<section class="card" id="sec-prompt--check">
+  <h2><span class="num">5</span>共用自检清单<span class="tag">贴在对话末尾</span></h2>
+  <pre>动笔前先自检，逐条回答"是 / 否"，有"否"就先说，再继续：
+1. 题面里的每个任务，我是否都定位到了作文的具体句子？
+2. 我引用的分数、板块、档位，是否和标准文件一致？
+3. 修改稿是否超过字数上限？
+4. 我是否把"不自然"误写成"语法错误"？
+5. 我是否给出了至少一条能直接搬到下一篇的规则？
+6. 我打的分与我给的四板块得分是否自洽？
+7. 修改稿里是否混进了原文没有的论据（新增即扣分）？
+8. 数据核对是否逐个数字过了一遍，而不是笼统说"数字基本准确"？</pre>
+</section>
+
+<section class="card" id="sec-prompt--pit">
+  <h2><span class="num">6</span>已知坑<span class="tag">原 5 条保留，补 3 条</span></h2>
+  <table>
+    <tr><th style="width:26%">坑</th><th>说明</th></tr>
+    <tr><td>把“高级词”当加分项</td><td><code>carries expectation for reunion</code>、<code>as a medium</code> 这类直译看似词汇量大，实际把意思说虚了。批改要专抓这条。</td></tr>
+    <tr><td>答问句不复现关键词</td><td>题干问 <code>Is it really helpful?</code>，回信第一句必须出现 <code>helpful / useful</code>，否则阅卷人扫不到任务达成。</td></tr>
+    <tr><td>时间链打架</td><td>活动在周四，回复截止也写周四，等于没给准备期。</td></tr>
+    <tr><td>双任务词数失衡</td><td>回信 81 词、邀请 24 词，两个任务的分量看起来不对等。</td></tr>
+    <tr><td>数据段只报数不判断</td><td>描述段写得准只是入场券，<code>Demand is real, yet trust is not.</code> 这种判断句才拉开档次。</td></tr>
+    <tr><td class="g">多选图当成饼图</td><td>合计 &gt; 100% 的图不能用 <code>account for</code>，也不能相加；写 <code>chosen by … of the respondents</code>。</td></tr>
+    <tr><td class="g">无年份的图写 rose / fell</td><td>只有一次调查、没有前后两次统计时，全段一般现在时；写了时间变化就会被判“读错图”。</td></tr>
+    <tr><td class="g">抄全部数字</td><td>把九个数一个不落地写下来，读者反而不知道图说明了什么；主旨句在前，数字只挑能证明它的那 2–4 个。</td></tr>
+  </table>
+</section>
+
+<div class="foot">
+  原 prompt 骨架（0–7 节与四段代码块）完整保留 · 精修集中在：板块评分锚点、可判定的硬指标（信息缺口 / 时间链 / 词数配比 / 数据核对）、自检清单补两条、已知坑补三条
+</div>
+
+</div>
+
+</section>
 <section class="book-sec" id="sec-sort" data-num="5.1" data-title="新题型 · 排序" data-sub="五个空就是五处接缝：上一段末句 → 下一段首句" data-group="新题型">
   <div class="sec-head"><div class="kicker">新题型</div><h2><span class="num">5.1</span>新题型 · 排序</h2><p>五个空就是五处接缝：上一段末句 → 下一段首句</p></div>
 
@@ -5536,7 +5813,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 </section>
     <details class="howto">
       <summary>这本手册怎么维护（以后加新章节）</summary>
-      <p>正文全部来自 <code>笔记/</code> 与 <code>题目/</code> 下的单页 HTML，本文件是它们合并、加外壳后的产物，共 15 节。<b>加新章节只要两步</b>：把新页面丢进 <code>笔记/</code>（文件名以编号开头，如 <code>4.1-xxx.html</code>），然后重跑：</p>
+      <p>正文全部来自 <code>笔记/</code> 与 <code>题目/</code> 下的单页 HTML，本文件是它们合并、加外壳后的产物，共 16 节。<b>加新章节只要两步</b>：把新页面丢进 <code>笔记/</code>（文件名以编号开头，如 <code>4.1-xxx.html</code>），然后重跑：</p>
       <pre>python _tools/build_book.py</pre>
       <p>脚本会自动扫描目录、按编号排序、按关键词归组（标题含「原因」进第二段，含「评论／建议」进第三段，在 <code>题目/</code> 里进练习，其余进第一段），并把样式作用域限定在该节内，不会污染别的节。要精确控制顺序与分组，就在 <code>BOOK</code> 列表里显式写一行。</p>
     </details>
@@ -5545,7 +5822,7 @@ footer{padding:26px 20px 60px; color:var(--muted); font-size:13px; text-align:ce
 
 <button class="backtop" id="backtop" title="回到顶部">↑</button>
 
-<footer>共 15 节 · 生成于 2026-12-09 01:54 · 单文件，离线可读，A4 可直接打印</footer>
+<footer>共 16 节 · 生成于 2026-12-09 02:02 · 单文件，离线可读，A4 可直接打印</footer>
 
 <script>
 (function(){
